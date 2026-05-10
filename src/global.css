@@ -1,0 +1,51 @@
+*, *::before, *::after { box-sizing: border-box; }
+html, body, #root { height: 100%; margin: 0; padding: 0; }
+
+body {
+  background: #f0eee9;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-family: "Archivo", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  color: #000;
+}
+
+button, input, textarea, select { font-family: inherit; }
+input::placeholder, textarea::placeholder { color: #999; font-weight: 400; }
+input[type="date"] { color: #000; }
+input[type="date"]::-webkit-calendar-picker-indicator {
+  filter: grayscale(1) contrast(2);
+  cursor: pointer;
+}
+::selection { background: #000; color: #fff; }
+
+.mk-shell {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 20px;
+}
+
+.mk-phone {
+  width: 390px;
+  height: 844px;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 8px 40px rgba(0,0,0,0.18);
+  border: 1px solid #000;
+}
+
+@media (max-width: 430px) {
+  .mk-shell {
+    padding: 0;
+    align-items: flex-start;
+    background: #fff;
+  }
+  .mk-phone {
+    width: 100%;
+    height: 100svh;
+    box-shadow: none;
+    border: none;
+  }
+}
